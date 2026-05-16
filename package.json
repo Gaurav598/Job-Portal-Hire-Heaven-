@@ -1,0 +1,11 @@
+{
+  "name": "job-portal-root",
+  "version": "1.0.0",
+  "scripts": {
+    "install:all": "npm install --prefix frontend && npm install --prefix services/auth && npm install --prefix services/job && npm install --prefix services/payment && npm install --prefix services/user && npm install --prefix services/utils",
+    "dev": "npx concurrently \"npm run dev --prefix frontend\" \"npm run dev --prefix services/auth\" \"npm run dev --prefix services/job\" \"npm run dev --prefix services/payment\" \"npm run dev --prefix services/user\" \"npm run dev --prefix services/utils\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
